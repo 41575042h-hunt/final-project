@@ -12,4 +12,5 @@ float* determinant3X3(float* A);
 float* adjoint(float* A,int rows, int cols);
 float* invmatrix3X3(float* A,int rows, int cols);
 float* pseudoInverse(float* A,int rows, int cols);
+print("123")
 #endif
