@@ -3,21 +3,13 @@
 
 #define SIZE 3
 
-// 1. 基礎運算 (Basic)
-void add(double a[SIZE][SIZE], double b[SIZE][SIZE], double res[SIZE][SIZE]);
-void elementwise_mult(double a[SIZE][SIZE], double b[SIZE][SIZE], double res[SIZE][SIZE]);
-void transpose(double a[SIZE][SIZE], double res[SIZE][SIZE]);
-
-// 2. 線性代數運算 (Linear)
-void mat_mult(double a[SIZE][SIZE], double b[SIZE][SIZE], double res[SIZE][SIZE]);
-
-// 3. 進階運算 (Advanced)
-double det2x2(double a[2][2]); // 簡報流程圖中計算 3x3 行列式的前置輔助函式
-double det3x3(double a[SIZE][SIZE]);
-void adj(double a[SIZE][SIZE], double res[SIZE][SIZE]);
-
-// 4. 反矩陣運算 (Inverse)
-int inv(double a[SIZE][SIZE], double res[SIZE][SIZE]);  // 回傳 1 代表成功，0 代表無反矩陣(det=0)
-int pinv(double a[SIZE][SIZE], double res[SIZE][SIZE]); // 偽反矩陣 (Pseudo Inverse)
-
+float* matrixAdd(float* A, float* B,int rows, int cols);
+float* elementWiseMultiply(float* A, float* B,int rows, int cols);
+float* transpose(float* A,int rows, int cols);
+float* matrixMultiply(float* A, float* B,int rowsA, int colsA, int colsB);
+float* determinant2X2(float* A);
+float* determinant3X3(float* A);
+float* adjoint(float* A,int rows, int cols);
+float* invmatrix3X3(float* A,int rows, int cols);
+float* pseudoInverse(float* A,int rows, int cols);
 #endif
