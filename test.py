@@ -1,2 +1,1 @@
-print("hi")
-print("123")
+print("This is our final project for the course!")
