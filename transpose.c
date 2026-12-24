@@ -15,6 +15,7 @@ float* transpose(float* A, int rows, int cols)
             C[j * rows + i] = A[i * cols + j];
         }
     }
+    
 
     return C;
 }
